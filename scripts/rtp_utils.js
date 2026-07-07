@@ -1,4 +1,4 @@
-	import { system } from "@minecraft/server";
+import { system } from "@minecraft/server";
 
 /**
  * @param {import("@minecraft/server").Player} player
